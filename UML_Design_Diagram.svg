@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+<style>text{font-family:Arial,sans-serif;fill:#172033}.box{fill:#f8fbff;stroke:#1c4e80;stroke-width:2}.head{fill:#dceeff;stroke:#1c4e80;stroke-width:2}.line{stroke:#333;stroke-width:2;fill:none}.dash{stroke:#555;stroke-width:2;stroke-dasharray:8 6;fill:none}.label{font-size:18px}.small{font-size:15px}.title{font-size:28px;font-weight:bold}</style>
+<text x="750" y="42" text-anchor="middle" class="title">Credit Score Simulator — UML Class Design</text>
+<!-- model boxes -->
+<rect x="55" y="100" width="250" height="90" class="box"/><rect x="55" y="100" width="250" height="38" class="head"/><text x="180" y="126" text-anchor="middle" class="label">Event</text><text x="180" y="164" text-anchor="middle" class="small">class</text>
+<rect x="55" y="300" width="250" height="100" class="box"/><rect x="55" y="300" width="250" height="38" class="head"/><text x="180" y="326" text-anchor="middle" class="label">EventLog</text><text x="180" y="364" text-anchor="middle" class="small">class</text>
+<rect x="440" y="100" width="280" height="100" class="box"/><rect x="440" y="100" width="280" height="38" class="head"/><text x="580" y="126" text-anchor="middle" class="label">CreditAccount</text><text x="580" y="164" text-anchor="middle" class="small">implements Writable</text>
+<rect x="390" y="330" width="330" height="110" class="box"/><rect x="390" y="330" width="330" height="38" class="head"/><text x="555" y="356" text-anchor="middle" class="label">BorrowerProfile</text><text x="555" y="394" text-anchor="middle" class="small">implements Writable</text>
+<rect x="400" y="610" width="350" height="110" class="box"/><rect x="400" y="610" width="350" height="38" class="head"/><text x="575" y="636" text-anchor="middle" class="label">CreditAssessmentSystem</text><text x="575" y="674" text-anchor="middle" class="small">implements Writable</text>
+<!-- persistence -->
+<rect x="930" y="100" width="250" height="90" class="box"/><rect x="930" y="100" width="250" height="38" class="head"/><text x="1055" y="126" text-anchor="middle" class="label">&lt;&lt;interface&gt;&gt;</text><text x="1055" y="164" text-anchor="middle" class="small">Writable</text>
+<rect x="900" y="300" width="290" height="100" class="box"/><rect x="900" y="300" width="290" height="38" class="head"/><text x="1045" y="326" text-anchor="middle" class="label">JsonReader</text><text x="1045" y="364" text-anchor="middle" class="small">class</text>
+<rect x="1220" y="300" width="250" height="100" class="box"/><rect x="1220" y="300" width="250" height="38" class="head"/><text x="1345" y="326" text-anchor="middle" class="label">JsonWriter</text><text x="1345" y="364" text-anchor="middle" class="small">class</text>
+<!-- ui -->
+<rect x="900" y="540" width="300" height="100" class="box"/><rect x="900" y="540" width="300" height="38" class="head"/><text x="1050" y="566" text-anchor="middle" class="label">CreditScoreGUI</text><text x="1050" y="604" text-anchor="middle" class="small">class</text>
+<rect x="1240" y="540" width="220" height="100" class="box"/><rect x="1240" y="540" width="220" height="38" class="head"/><text x="1350" y="566" text-anchor="middle" class="label">ScoreGaugePanel</text><text x="1350" y="604" text-anchor="middle" class="small">class</text>
+<rect x="1050" y="730" width="180" height="90" class="box"/><rect x="1050" y="730" width="180" height="38" class="head"/><text x="1140" y="756" text-anchor="middle" class="label">Main</text><text x="1140" y="794" text-anchor="middle" class="small">class</text>
+<!-- associations -->
+<path d="M180 190 L180 300" class="line"/><text x="190" y="245" class="small">1</text><text x="190" y="292" class="small">0..*</text>
+<path d="M305 145 L440 145" class="line"/><text x="320" y="135" class="small">uses</text>
+<path d="M555 200 L555 330" class="line"/><text x="565" y="225" class="small">0..*</text><text x="565" y="320" class="small">1</text>
+<path d="M555 440 L575 610" class="line"/><text x="565" y="490" class="small">0..*</text><text x="585" y="600" class="small">1</text>
+<!-- implements -->
+<path d="M580 100 L930 190" class="dash"/><path d="M720 190 l-18 -4 l10 15 z" fill="white" stroke="#555"/><path d="M555 330 L930 190" class="dash"/><path d="M930 190 l-18 -4 l10 15 z" fill="white" stroke="#555"/><path d="M575 610 L930 190" class="dash"/><path d="M930 190 l-18 -4 l10 15 z" fill="white" stroke="#555"/>
+<!-- UI associations -->
+<path d="M900 590 L750 665" class="line"/><text x="790" y="600" class="small">1</text><text x="840" y="650" class="small">uses</text>
+<path d="M1200 590 L1240 590" class="line"/><text x="1202" y="578" class="small">1</text>
+<path d="M1050 780 L1050 640" class="dash"/><text x="1060" y="710" class="small">creates</text>
+<path d="M900 350 L750 665" class="dash"/><text x="780" y="470" class="small">reads</text>
+<path d="M1220 350 L750 665" class="dash"/><text x="1040" y="470" class="small">writes</text>
+<text x="70" y="860" class="small">Solid lines show associations with multiplicities. Dashed lines show implements or application wiring.</text>
+</svg>

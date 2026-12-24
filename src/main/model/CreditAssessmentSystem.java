@@ -27,6 +27,8 @@ public class CreditAssessmentSystem implements Writable {
             throw new IllegalArgumentException("Borrower cannot be null");
         }
         borrowers.add(borrower);
+        EventLog.getInstance().logEvent(new Event("Borrower added to assessment system: "
+                + borrower.getName()));
     }
 
     // EFFECTS: returns this credit assessment system as a JSON object
@@ -59,7 +61,10 @@ public class CreditAssessmentSystem implements Writable {
         score += calculatePaymentPoints(borrower.getTotalMissedPayments());
         score += calculateUtilizationPoints(borrower.getCreditUtilization());
         score += calculateHistoryPoints(borrower.getOldestAccountAgeInMonths());
-        return Math.min(score, MAXIMUM_SCORE);
+        int finalScore = Math.min(score, MAXIMUM_SCORE);
+        EventLog.getInstance().logEvent(new Event("Credit score calculated for "
+                + borrower.getName() + ": " + finalScore));
+        return finalScore;
     }
 
     // EFFECTS: returns an explanation of the factors used to calculate the score

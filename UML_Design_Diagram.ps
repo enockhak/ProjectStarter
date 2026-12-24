@@ -1,0 +1,45 @@
+%!PS-Adobe-3.0
+/Helvetica findfont 10 scalefont setfont
+/box { /h exch def /w exch def /y exch def /x exch def newpath x y moveto w 0 rlineto 0 h rlineto w neg 0 rlineto closepath stroke x 8 add y h 18 sub moveto } def
+/label { show } def
+/line { newpath moveto lineto stroke } def
+72 740 moveto (Credit Score Simulator - UML Class Design) show
+% model boxes
+72 590 150 70 box (Event) label
+72 450 150 70 box (EventLog) label
+300 590 190 70 box (CreditAccount) label
+300 430 190 70 box (BorrowerProfile) label
+300 270 190 70 box (CreditAssessmentSystem) label
+% persistence boxes
+570 590 150 70 box (<<interface>> Writable) label
+570 430 150 70 box (JsonReader) label
+770 430 150 70 box (JsonWriter) label
+% ui boxes
+570 270 170 70 box (CreditScoreGUI) label
+770 270 150 70 box (ScoreGaugePanel) label
+650 110 100 70 box (Main) label
+% associations
+147 590 147 520 line
+147 450 147 520 line
+395 590 395 500 line
+395 430 395 340 line
+% implements dashed approximated by regular lines with labels
+490 625 570 625 line
+490 465 570 625 line
+490 305 570 625 line
+% gui wiring
+570 305 490 305 line
+740 305 770 305 line
+700 180 655 270 line
+% multiplicities and relationship labels
+155 555 moveto (0..*) show
+155 525 moveto (1) show
+405 550 moveto (0..*) show
+405 485 moveto (1) show
+405 390 moveto (0..*) show
+405 335 moveto (1) show
+500 635 moveto (implements) show
+580 475 moveto (reads) show
+770 475 moveto (writes) show
+72 55 moveto (Solid lines indicate associations; multiplicities are shown beside model relationships.) show
+showpage

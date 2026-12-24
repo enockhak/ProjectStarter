@@ -23,6 +23,7 @@ public class BorrowerProfile implements Writable {
 
         this.name = name.trim();
         accounts = new ArrayList<>();
+        EventLog.getInstance().logEvent(new Event("Borrower created: " + this.name));
     }
 
     // MODIFIES: this
@@ -32,6 +33,8 @@ public class BorrowerProfile implements Writable {
             throw new IllegalArgumentException("Credit account cannot be null");
         }
         accounts.add(account);
+        EventLog.getInstance().logEvent(new Event("Credit account added to " + name + ": "
+                + account.getAccountName()));
     }
 
     // EFFECTS: returns this borrower profile as a JSON object

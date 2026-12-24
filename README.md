@@ -62,3 +62,28 @@ Run `ui.Main` from VS Code to open the graphical Credit Score Simulator. Applica
   needle animate from 300 to the selected borrower's calculated score.
 - You can save the state of my application by clicking **Save Data** in the top-right corner.
 - You can reload the state of my application by clicking **Load Data** in the top-right corner.
+
+## Phase 4: Task 2
+
+The application reuses the `Event` and `EventLog` classes in the `model` package. Model events are logged when a
+borrower is created and added to the system, when a credit account is added, and when a simulated score is calculated.
+The console application prints the events when the user quits, and the GUI prints them when its process closes.
+
+Representative output:
+
+```
+Borrower created: Alex
+Borrower added to assessment system: Alex
+Credit account added to Alex: Student Visa
+Credit score calculated for Alex: 742
+```
+
+## Phase 4: Task 3
+
+The UML class diagram is included in the project root as `UML_Design_Diagram.pdf`. It includes the application
+classes, the `Writable` interface, subtyping relationships, associations, and multiplicities.
+
+If I had more time, I would refactor score calculation into a separate `CreditScoreCalculator` class. This would
+separate borrower storage from scoring rules and make the calculation easier to test and modify. I would also add a
+repository abstraction for JSON persistence so the user interfaces would not coordinate directly with the reader and
+writer classes. These changes would improve separation of responsibilities without adding new features.

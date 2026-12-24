@@ -8,6 +8,8 @@ import java.util.Scanner;
 import model.BorrowerProfile;
 import model.CreditAccount;
 import model.CreditAssessmentSystem;
+import model.Event;
+import model.EventLog;
 import persistence.JsonReader;
 import persistence.JsonWriter;
 
@@ -34,13 +36,17 @@ public class CreditScoreApp {
     private void runApp() {
         boolean running = true;
         System.out.println("Welcome to the Credit Score Simulator");
-        System.out.println("For education only — not for real lending decisions.");
+        System.out.println("Warning: This is not for borrowing purposes.");
+        
         while (running) {
             displayMenu();
             String command = input.nextLine().trim().toLowerCase();
             running = processCommand(command);
         }
         System.out.println("Goodbye!");
+        for (Event event : EventLog.getInstance()) {
+            System.out.println(event);
+        }
     }
 
     // MODIFIES: this

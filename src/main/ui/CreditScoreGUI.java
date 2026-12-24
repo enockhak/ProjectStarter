@@ -336,12 +336,12 @@ public class CreditScoreGUI extends JFrame {
         return panel;
     }
 
-    // EFFECTS: returns the educational-use disclaimer
+    // EFFECTS: returns the disclaimer for not borrowing purpose
     private JLabel createDisclaimer() {
         JLabel label = new JLabel(
-                "<html><div style='text-align:center;'>For education only - not for<br>"
-                        + "lending decisions.</div></html>",
-                SwingConstants.CENTER);
+                "<html><div style='text-align:center;'> Free access to credit information - not for<br>"
+                        + "lending decisions.</div></html>"
+                , SwingConstants.CENTER);
         label.setBorder(BorderFactory.createEmptyBorder(10, 6, 10, 6));
         return label;
     }

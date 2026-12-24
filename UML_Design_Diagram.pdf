@@ -1,0 +1,100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 2164 >>
+stream
+q
+1 0 0 1 0 0 cm
+0.8 w
+BT /F1 20 Tf 350 660 Td (Credit Score Simulator - UML Class Design) Tj ET
+50 500 180 70 re S
+50 546 m 230 546 l S
+BT /F1 14 Tf 58 553 Td (Event) Tj ET
+BT /F1 10 Tf 58 510 Td (class) Tj ET
+50 350 180 70 re S
+50 396 m 230 396 l S
+BT /F1 14 Tf 58 403 Td (EventLog) Tj ET
+BT /F1 10 Tf 58 360 Td (class) Tj ET
+300 500 210 70 re S
+300 546 m 510 546 l S
+BT /F1 14 Tf 308 553 Td (CreditAccount) Tj ET
+BT /F1 10 Tf 308 510 Td (implements Writable) Tj ET
+300 350 210 70 re S
+300 396 m 510 396 l S
+BT /F1 14 Tf 308 403 Td (BorrowerProfile) Tj ET
+BT /F1 10 Tf 308 360 Td (implements Writable) Tj ET
+300 200 230 70 re S
+300 246 m 530 246 l S
+BT /F1 14 Tf 308 253 Td (CreditAssessmentSystem) Tj ET
+BT /F1 10 Tf 308 210 Td (implements Writable) Tj ET
+600 500 170 70 re S
+600 546 m 770 546 l S
+BT /F1 14 Tf 608 553 Td (Writable) Tj ET
+BT /F1 10 Tf 608 510 Td (<<interface>>) Tj ET
+600 350 170 70 re S
+600 396 m 770 396 l S
+BT /F1 14 Tf 608 403 Td (JsonReader) Tj ET
+BT /F1 10 Tf 608 360 Td (class) Tj ET
+800 350 170 70 re S
+800 396 m 970 396 l S
+BT /F1 14 Tf 808 403 Td (JsonWriter) Tj ET
+BT /F1 10 Tf 808 360 Td (class) Tj ET
+600 200 190 70 re S
+600 246 m 790 246 l S
+BT /F1 14 Tf 608 253 Td (CreditScoreGUI) Tj ET
+BT /F1 10 Tf 608 210 Td (class) Tj ET
+820 200 150 70 re S
+820 246 m 970 246 l S
+BT /F1 14 Tf 828 253 Td (ScoreGaugePanel) Tj ET
+BT /F1 10 Tf 828 210 Td (class) Tj ET
+680 70 110 60 re S
+680 106 m 790 106 l S
+BT /F1 14 Tf 688 113 Td (Main) Tj ET
+BT /F1 10 Tf 688 80 Td (class) Tj ET
+140 500 m 140 420 l S
+BT /F1 10 Tf 150 455 Td (1 / 0..*) Tj ET
+230 535 m 300 535 l S
+BT /F1 10 Tf 240 545 Td (uses) Tj ET
+405 500 m 405 420 l S
+BT /F1 10 Tf 415 455 Td (1 / 0..*) Tj ET
+415 350 m 415 270 l S
+BT /F1 10 Tf 425 305 Td (1 / 0..*) Tj ET
+510 535 m 600 535 l S
+510 385 m 600 535 l S
+530 235 m 600 535 l S
+BT /F1 10 Tf 535 550 Td (implements) Tj ET
+600 235 m 530 235 l S
+790 235 m 820 235 l S
+735 130 m 695 200 l S
+600 385 m 530 235 l S
+800 385 m 530 235 l S
+BT /F1 10 Tf 615 410 Td (reads) Tj ET
+BT /F1 10 Tf 810 410 Td (writes) Tj ET
+BT /F1 10 Tf 50 30 Td (Solid lines show associations; multiplicities are shown beside model relationships.) Tj ET
+Q
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 1000 700] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000002294 00000 n 
+0000002421 00000 n 
+0000002478 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+2527
+%%EOF
